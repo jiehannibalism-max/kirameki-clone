@@ -1,0 +1,13 @@
+# 系统垃圾
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+
+# 依赖（本项目为静态站点，无 node_modules）
+node_modules/
